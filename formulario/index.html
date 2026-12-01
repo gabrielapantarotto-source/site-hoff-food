@@ -770,6 +770,11 @@ footer{padding-block:6px 30px;text-align:center;font-size:14px;color:var(--muted
         /* Lead em todo envio; LeadQualificado só de R$ 50 mil para cima (para a Meta otimizar para esse público) */
         var qualificado = payload.qualificacao !== 'Abaixo do mínimo';
         if(typeof window.fbq === 'function'){
+          /* correspondência avançada: telefone e nome vão para a Meta já com hash, o que melhora a qualidade da correspondência do evento */
+          try{
+            var pn = payload.nome.toLowerCase().split(/\s+/);
+            window.fbq('init', CONFIG.PIXEL_ID, {ph: telDigits().length === 11 ? '55' + telDigits() : telDigits(), fn: pn[0], ln: pn.length > 1 ? pn[pn.length - 1] : '', country: 'br', external_id: payload.id_envio});
+          }catch(_){}
           window.fbq('track','Lead');
           if(qualificado) window.fbq('trackCustom','LeadQualificado',{faturamento: payload.faturamento, qualificacao: payload.qualificacao});
         }
