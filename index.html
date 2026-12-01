@@ -313,16 +313,8 @@ em.hl{font-style:normal;color:var(--tomato)}
 @media (min-width:821px){#escala .changes .change:last-child:nth-child(3n+1){grid-column:1/-1}#escala .changes .change:last-child:nth-child(3n+1) .ch-top{min-height:0}}
 @media (max-width:1100px){.steps .step:last-child:nth-child(odd){grid-column:1/-1}}
 .method-fine{max-width:760px;margin:24px auto 0;text-align:center}
-.bonus-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;max-width:1040px;margin-inline:auto}
-.bonus{background:var(--card);border:1.5px solid var(--line);border-radius:28px;padding:clamp(26px,3.5vw,40px);display:flex;flex-direction:column;gap:10px}
-.bonus-tag{font:700 13px/1.2 var(--f-body);letter-spacing:.14em;text-transform:uppercase;color:var(--tomato)}
-.bonus h3{font-size:clamp(24px,2.6vw,30px);line-height:1.1;text-wrap:balance}
-.bonus-val{align-self:flex-start;padding:5px 12px;border-radius:999px;background:var(--tint);color:var(--tomato);font-weight:800;font-size:15px}
-.bonus p:last-child{color:var(--muted);font-size:17px}
-.bonus-fine{max-width:760px;margin:26px auto 0;text-align:center}
 .nb{white-space:nowrap}
 .results-explain{margin-top:26px;max-width:72ch;font-size:17px;line-height:1.55;color:var(--ink)}
-@media (max-width:820px){.bonus-grid{grid-template-columns:minmax(0,1fr)}}
 .facts{display:grid;gap:14px;align-content:center}
 .fact{padding:22px 24px;border-radius:20px;background:var(--bg);border:1.5px solid var(--line);display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 20px;align-items:center}
 .fact b{font:800 clamp(34px,4vw,44px)/1 var(--f-display);font-stretch:80%;color:var(--tomato);min-width:3.3ch}
@@ -1037,33 +1029,8 @@ fieldset.field{border:0;padding:0;margin:0;min-width:0}
   </div>
 </section>
 
-<!-- 5. O QUE VEM JUNTO -->
-<section class="band" id="bonus">
-  <div class="wrap">
-    <div class="head center">
-      <p class="eyebrow">O que vem junto</p>
-      <h2>Além do acompanhamento, você leva dois bônus.</h2>
-    </div>
-    <div class="bonus-grid">
-      <article class="bonus">
-        <p class="bonus-tag">Bônus 1</p>
-        <h3>3 meses de Cardápio Web integrado ao iFood</h3>
-        <p class="bonus-val">Valor R$ 720</p>
-        <p>Pedido direto do cliente para o seu delivery, sem comissão de marketplace. Do dia 90 em diante a assinatura passa para a sua conta e continua sua.</p>
-      </article>
-      <article class="bonus">
-        <p class="bonus-tag">Bônus 2</p>
-        <h3>Captação de 3 vídeos profissionais por trimestre</h3>
-        <p class="bonus-val">Valor R$ 2.400 por trimestre</p>
-        <p>Eu vou até o seu delivery no primeiro mês de cada trimestre, em data combinada antes, capto e edito os vídeos. Disponível em Hortolândia, Campinas, Sumaré, Valinhos, Vinhedo e Paulínia.</p>
-      </article>
-    </div>
-    <p class="fine bonus-fine">Moro em Hortolândia e atendo o Brasil inteiro. A captação presencial vale para a região acima. O restante da operação é feito à distância.</p>
-  </div>
-</section>
-
 <!-- 6. RESULTADOS -->
-<section class="band bg-kraft" id="resultados">
+<section class="band" id="resultados">
   <div class="wrap">
     <div class="head">
       <p class="eyebrow">Resultados reais</p>
@@ -1203,13 +1170,12 @@ fieldset.field{border:0;padding:0;margin:0;min-width:0}
         <details name="faq"><summary>Serve pro meu tipo de negócio?<svg class="ic" aria-hidden="true"><use href="#i-down"/></svg></summary><p class="ans">Serve para donos de delivery que vendem pelo iFood. A Gabriela já entregou mais de 150 projetos com o Estúdio Hoff, de hamburgueria a pizzaria. O método rende mais pra quem já vende bem no iFood; quem ainda não tem canal próprio começa pelo cardápio próprio.</p></details>
         <details name="faq"><summary>Como funciona a contratação?<svg class="ic" aria-hidden="true"><use href="#i-down"/></svg></summary><p class="ans">Você preenche o formulário e eu olho o seu delivery. Depois chamo você no WhatsApp para marcar a conversa. Se fizer sentido, a gente segue para o onboarding. É um acompanhamento mensal, com prazo mínimo de 6 meses.</p></details>
         <details name="faq"><summary>Quanto custa?<svg class="ic" aria-hidden="true"><use href="#i-down"/></svg></summary><p class="ans">O valor e as condições eu apresento na reunião, com base nos seus números. É um acompanhamento mensal, com prazo mínimo de 6 meses.</p></details>
-        <details name="faq"><summary>Tem fidelidade?<svg class="ic" aria-hidden="true"><use href="#i-down"/></svg></summary><p class="ans">O prazo mínimo é de 6 meses. Do dia 90 ao dia 100 a gente abre os números juntos. Se você fez a sua parte e a mídia não se pagou, pode encerrar sem multa. Se a mídia se pagou, a saída tem custo de 30% do que falta para completar o mínimo. Em qualquer caso você mantém os bônus. Tudo isso fica escrito no contrato.</p></details>
+        <details name="faq"><summary>Tem fidelidade?<svg class="ic" aria-hidden="true"><use href="#i-down"/></svg></summary><p class="ans">O prazo mínimo é de 6 meses. Do dia 90 ao dia 100 a gente abre os números juntos. Se você fez a sua parte e a mídia não se pagou, pode encerrar sem multa. Se a mídia se pagou, a saída tem custo de 30% do que falta para completar o mínimo. Tudo isso fica escrito no contrato.</p></details>
       </div>
       <div class="faq-col">
         <details name="faq"><summary>Em quanto tempo vejo resultado?<svg class="ic" aria-hidden="true"><use href="#i-down"/></svg></summary><p class="ans">O canal fica no ar em até 10 dias, contados a partir do momento em que você me envia o que eu pedir. Não prometo número, porque o resultado depende do cardápio, da operação e da região.</p></details>
         <details name="faq"><summary>Preciso sair do iFood?<svg class="ic" aria-hidden="true"><use href="#i-down"/></svg></summary><p class="ans">Não. O iFood continua rodando. A ideia é parar de depender só dele.</p></details>
         <details name="faq"><summary>Quem paga a verba de anúncio?<svg class="ic" aria-hidden="true"><use href="#i-down"/></svg></summary><p class="ans">Você, direto à plataforma de anúncios, na sua conta, cerca de R$ 30 por dia. Eu não recebo nem administro esse dinheiro.</p></details>
-        <details name="faq"><summary>O Cardápio Web fica comigo?<svg class="ic" aria-hidden="true"><use href="#i-down"/></svg></summary><p class="ans">Você recebe 3 meses de bônus. Do dia 90 em diante a assinatura passa para a sua conta, e você segue com ela.</p></details>
       </div>
     </div>
     <details class="faq-more" id="todas-duvidas">
@@ -1223,7 +1189,7 @@ fieldset.field{border:0;padding:0;margin:0;min-width:0}
         </div>
         <div class="faq-col">
         <details name="faq"><summary>Quanto tempo eu preciso dedicar?<svg class="ic" aria-hidden="true"><use href="#i-down"/></svg></summary><p class="ans">Cerca de 15 minutos por dia para acompanhar e usar o que foi entregue.</p></details>
-        <details name="faq"><summary>Vocês produzem as fotos do meu cardápio?<svg class="ic" aria-hidden="true"><use href="#i-down"/></svg></summary><p class="ans">As imagens vêm do seu negócio. Eu monto a estratégia e a campanha em cima do material que você fornece. Na região de Hortolândia, Campinas, Sumaré, Valinhos, Vinhedo e Paulínia, a captação de vídeos presencial vem como bônus.</p></details>
+        <details name="faq"><summary>Vocês produzem as fotos do meu cardápio?<svg class="ic" aria-hidden="true"><use href="#i-down"/></svg></summary><p class="ans">As imagens vêm do seu negócio. Eu monto a estratégia e a campanha em cima do material que você fornece.</p></details>
         <details name="faq"><summary>Quem cuida do meu projeto e com que frequência?<svg class="ic" aria-hidden="true"><use href="#i-down"/></svg></summary><p class="ans">A Gabriela Pantarotto cuida de cada projeto. Você recebe um resumo toda semana no grupo de WhatsApp. Os encontros de estratégia são dois no primeiro mês e um por mês depois.</p></details>
         <details name="faq"><summary>Não tenho lista de clientes. Consigo começar?<svg class="ic" aria-hidden="true"><use href="#i-down"/></svg></summary><p class="ans">Consegue. O cardápio próprio guarda o contato de cada cliente que pede direto, e essa lista alimenta a recompra semanal. Quanto antes o canal entra no ar, antes ela começa a existir.</p></details>
         <details name="faq"><summary>Não tenho tempo de aprender ferramenta nova. Como fica?<svg class="ic" aria-hidden="true"><use href="#i-down"/></svg></summary><p class="ans">O hoff.food cuida da parte técnica, do cardápio à campanha. Você acompanha os números e decide o rumo.</p></details>
@@ -1343,7 +1309,7 @@ fieldset.field{border:0;padding:0;margin:0;min-width:0}
   /* Entrada suave dos blocos ao rolar */
   var mobile = window.matchMedia && matchMedia('(max-width:720px)').matches;
   if('IntersectionObserver' in window){
-    var targets = document.querySelectorAll('.head,.pain,.turn>*,.change,.plan,.step,.result,.start,.deliver,.feature,.escala,.sub-title,.timeline li,.portrait,.who-copy>*,.form,.fine,.changes-close,.faq details,.bonus,.closing .wrap>*,.rail');
+    var targets = document.querySelectorAll('.head,.pain,.turn>*,.change,.plan,.step,.result,.start,.deliver,.feature,.escala,.sub-title,.timeline li,.portrait,.who-copy>*,.form,.fine,.changes-close,.faq details,.closing .wrap>*,.rail');
     var rv = new IntersectionObserver(function(en){
       en.forEach(function(x){ if(x.isIntersecting || x.boundingClientRect.top < 0){ x.target.classList.add('in'); rv.unobserve(x.target); } });
     }, {threshold:.1, rootMargin:'0px 0px -6% 0px'});
